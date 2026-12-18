@@ -1,6 +1,6 @@
 # Samsun University | Software Engineering Web Redesign Project 🎓
 
-A modern, high-performance redesign of the **Samsun University Software Engineering** department website. Developed as a midterm project focusing on professional UI/UX, semantic HTML5, and advanced CSS3 layouts.
+A redesign of the **Samsun University Software Engineering** department website. A midterm project in HTML and CSS.
 
 ## 🚀 Live Demo
 Experience the live site here:  
